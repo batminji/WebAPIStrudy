@@ -1,0 +1,6 @@
+@WebAPIStrudy_HostAddress = http://localhost:5297
+
+GET {{WebAPIStrudy_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
